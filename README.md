@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hi, I'm Berkay 👋
-
 **Student in Istanbul · systems, cryptography & hardware tinkerer**
 
 I like building things from first principles: crypto primitives in Rust, VPNs, homelab infrastructure,
@@ -11,7 +9,7 @@ console mods and emulators. Aiming for electronics + physics.
 
 ---
 
-### 🔨 Featured project
+###  Featured project
 
 #### [🔐 easylock](https://github.com/zlixas/easylock)
 A cryptography toolkit written **from scratch in Rust** with zero dependencies: AES, ChaCha20, Curve25519,
