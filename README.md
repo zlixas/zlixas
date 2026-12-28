@@ -18,6 +18,15 @@ RSA, Argon2id and post-quantum **ML-KEM**. CLI, terminal UI, desktop app and an
 
 `Rust` `WebAssembly` `Tauri` `post-quantum`
 
+### 🛠️ More projects
+
+- [**kanat**](https://github.com/zlixas/kanat): design a model glider and see how it will fly. A vortex-lattice
+  solver in Rust that [runs in your browser](https://zlixas.github.io/kanat/).
+- [**ohmlet**](https://github.com/zlixas/ohmlet): draw a circuit, see it run. A SPICE-style simulator in Rust, in the
+  terminal and [in your browser](https://zlixas.github.io/ohmlet/).
+- [**payguard**](https://github.com/zlixas/payguard): a pay-per-megabyte WireGuard VPN, settled over payment channels
+  on a testnet.
+
 ### 🧰 What I work with
 
 ![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust)
